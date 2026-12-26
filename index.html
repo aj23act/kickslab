@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KicksLab — Footwear Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="promo-bar">
+        New here? Save 20% with code: <strong>YR24</strong>
+      </div>
+
+      <nav class="navbar">
+        <div class="nav-left">
+          <a href="#" class="logo">
+            <img src="./assets/imges/100.png" alt="KicksLab" />
+          </a>
+          <ul class="nav-links">
+            <li><a href="#products">Women</a></li>
+            <li><a href="#products">Men</a></li>
+            <li><a href="#products">Kids</a></li>
+            <li><a href="#products">Classic</a></li>
+            <li><a href="#products">Sport</a></li>
+            <li><a href="#products">Sale</a></li>
+          </ul>
+        </div>
+
+        <div class="nav-icons">
+          <button aria-label="Favorites">
+            <img src="./assets/imges/Heart.png" alt="" />
+          </button>
+          <button id="cart-btn" class="cart-btn" aria-label="Cart">
+            <img src="./assets/imges/box.png" alt="" />
+            <span id="cart-count" class="cart-count">0</span>
+          </button>
+          <button aria-label="Profile">
+            <img src="./assets/imges/pp.png" alt="" />
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hero-title">SHOP ALL</h1>
+
+        <img
+          src="./assets/imges/Sport Shoes.png"
+          alt="Blue running sneaker"
+          class="hero-shoe"
+        />
+
+        <span class="hero-tag tag-left">ADJUSTABLE</span>
+        <span class="hero-tag tag-right">SOFT PAD</span>
+
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">NEW ARRIVALS</a>
+          <a href="#best-selling" class="btn btn-secondary">WHAT'S TRENDING</a>
+        </div>
+      </section>
+
+      <section id="products" class="products">
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="women">Women</button>
+          <button class="filter-btn" data-filter="men">Men</button>
+          <button class="filter-btn" data-filter="kids">Kids</button>
+          <button class="filter-btn" data-filter="classic">Classic</button>
+          <button class="filter-btn" data-filter="sport">Sport</button>
+          <button class="filter-btn" data-filter="sale">Sale</button>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-category="women classic">
+            <div class="product-media">
+              <button class="wishlist-btn" aria-label="Add to wishlist">
+                <img src="./assets/imges/Heart.png" alt="" />
+              </button>
+              <img src="./assets/imges/air-max-90-flyease.png" alt="Aero Glide White" class="product-img" />
+              <button class="add-to-cart">Add To Cart</button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Aero Glide White</h3>
+              <div class="product-price">
+                <span class="price-current">$160</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="rating-count">(88)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="men sport">
+            <div class="product-media">
+              <button class="wishlist-btn" aria-label="Add to wishlist">
+                <img src="./assets/imges/Heart.png" alt="" />
+              </button>
+              <img src="./assets/imges/air-zoom-pegasus-37.png" alt="Crimson Runner" class="product-img" />
+              <button class="add-to-cart">Add To Cart</button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Crimson Runner</h3>
+              <div class="product-price">
+                <span class="price-current">$140</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                <span class="rating-count">(64)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="kids classic">
+            <div class="product-media">
+              <button class="wishlist-btn" aria-label="Add to wishlist">
+                <img src="./assets/imges/Heart.png" alt="" />
+              </button>
+              <img src="./assets/imges/Maroon.png" alt="Sky Pulse Classic" class="product-img" />
+              <button class="add-to-cart">Add To Cart</button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Sky Pulse Classic</h3>
+              <div class="product-price">
+                <span class="price-current">$155</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars" aria-label="4 out of 5 stars">★★★★<span class="star-empty">★</span></span>
+                <span class="rating-count">(52)</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="men sport sale">
+            <div class="product-media">
+              <span class="discount-badge">-35%</span>
+              <button class="wishlist-btn" aria-label="Add to wishlist">
+                <img src="./assets/imges/Heart.png" alt="" />
+              </button>
+              <img src="./assets/imges/cosmic-unity.png" alt="Neon Stride Pro" class="product-img" />
+              <button class="add-to-cart">Add To Cart</button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-title">Neon Stride Pro</h3>
+              <div class="product-price">
+                <span class="price-sale">$120</span>
+                <span class="price-old">$185</span>
+              </div>
+              <div class="product-rating">
+                <span class="stars" aria-label="4 out of 5 stars">★★★★<span class="star-empty">★</span></span>
+                <span class="rating-count">(75)</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="collections">
+        <div class="collection-card">
+          <img src="./assets/imges/FAMOUS MUICHES.png" alt="Street style sneakers" />
+          <div class="collection-content">
+            <h2>NEW CLASSICS</h2>
+            <a href="#products" class="collection-btn">SHOP NOW</a>
+          </div>
+        </div>
+
+        <div class="collection-card offset">
+          <img src="./assets/imges/special colllection 17.png" alt="Special collection sneakers" />
+          <div class="collection-content">
+            <h2>SPECIAL COLLECTION</h2>
+            <a href="#products" class="collection-btn">SHOP NOW</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="best-selling" class="best-selling">
+        <div class="section-header">
+          <h2 class="section-title">
+            <span class="text-outline">BEST</span>
+            <span class="text-solid">SELL</span><span class="text-outline">ING</span>
+          </h2>
+
+          <div class="slider-controls">
+            <button class="slider-btn" aria-label="Previous">
+              <span>PREV</span>
+              <span class="arrow">←</span>
+            </button>
+            <button class="slider-btn" aria-label="Next">
+              <span>NEXT</span>
+              <span class="arrow">→</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="products-grid">
+            <article class="product-card" data-category="women classic">
+                <div class="product-media">
+                  <button class="wishlist-btn" aria-label="Add to wishlist">
+                    <img src="./assets/imges/Heart.png" alt="" />
+                  </button>
+                  <img src="./assets/imges/air-max-90-flyease.png" alt="Aero Glide White" class="product-img" />
+                  <button class="add-to-cart">Add To Cart</button>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-title">Aero Glide White</h3>
+                  <div class="product-price">
+                    <span class="price-current">$160</span>
+                  </div>
+                  <div class="product-rating">
+                    <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                    <span class="rating-count">(88)</span>
+                  </div>
+                </div>
+              </article>
+    
+              <article class="product-card" data-category="men sport">
+                <div class="product-media">
+                  <button class="wishlist-btn" aria-label="Add to wishlist">
+                    <img src="./assets/imges/Heart.png" alt="" />
+                  </button>
+                  <img src="./assets/imges/air-zoom-pegasus-37.png" alt="Crimson Runner" class="product-img" />
+                  <button class="add-to-cart">Add To Cart</button>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-title">Crimson Runner</h3>
+                  <div class="product-price">
+                    <span class="price-current">$140</span>
+                  </div>
+                  <div class="product-rating">
+                    <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
+                    <span class="rating-count">(64)</span>
+                  </div>
+                </div>
+              </article>
+    
+              <article class="product-card" data-category="kids classic">
+                <div class="product-media">
+                  <button class="wishlist-btn" aria-label="Add to wishlist">
+                    <img src="./assets/imges/Heart.png" alt="" />
+                  </button>
+                  <img src="./assets/imges/Maroon.png" alt="Sky Pulse Classic" class="product-img" />
+                  <button class="add-to-cart">Add To Cart</button>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-title">Sky Pulse Classic</h3>
+                  <div class="product-price">
+                    <span class="price-current">$155</span>
+                  </div>
+                  <div class="product-rating">
+                    <span class="stars" aria-label="4 out of 5 stars">★★★★<span class="star-empty">★</span></span>
+                    <span class="rating-count">(52)</span>
+                  </div>
+                </div>
+              </article>
+    
+              <article class="product-card" data-category="men sport sale">
+                <div class="product-media">
+                  <span class="discount-badge">-35%</span>
+                  <button class="wishlist-btn" aria-label="Add to wishlist">
+                    <img src="./assets/imges/Heart.png" alt="" />
+                  </button>
+                  <img src="./assets/imges/cosmic-unity.png" alt="Neon Stride Pro" class="product-img" />
+                  <button class="add-to-cart">Add To Cart</button>
+                </div>
+                <div class="product-info">
+                  <h3 class="product-title">Neon Stride Pro</h3>
+                  <div class="product-price">
+                    <span class="price-sale">$120</span>
+                    <span class="price-old">$185</span>
+                  </div>
+                  <div class="product-rating">
+                    <span class="stars" aria-label="4 out of 5 stars">★★★★<span class="star-empty">★</span></span>
+                    <span class="rating-count">(75)</span>
+                  </div>
+                </div>
+              </article>    
+        </div>
+
+        <div class="section-footer">
+          <a href="#products" class="shop-now-btn">SHOP NOW</a>
+        </div>
+      </section>
+
+      <section class="categories">
+        <a href="#products" class="category-card cat-kids">
+          <img src="./assets/imges/kids.png" alt="Kids shoes" />
+          <span class="cat-badge">KIDS</span>
+        </a>
+
+        <a href="#products" class="category-card cat-women">
+          <img src="./assets/imges/women.png" alt="Women sneakers" />
+          <span class="cat-badge">WOMEN</span>
+        </a>
+
+        <a href="#products" class="category-card cat-sneakers">
+          <img src="./assets/imges/sneakers.png" alt="White sneakers" />
+          <span class="cat-badge">SNEAKERS</span>
+        </a>
+
+        <a href="#products" class="category-card cat-boots">
+          <img src="./assets/imges/boots.png" alt="Boots" />
+          <span class="cat-badge cat-badge-light">BOOTS</span>
+        </a>
+
+        <a href="#products" class="category-card cat-men">
+          <img src="./assets/imges/men.png" alt="Men boots" />
+          <span class="cat-badge cat-badge-light">MEN</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-info">
+            <a href="#" class="footer-logo">KicksLab</a>
+
+            <div class="footer-block">
+              <p class="footer-label">Address:</p>
+              <p class="footer-text">London, United Kingdom</p>
+            </div>
+
+            <div class="footer-block">
+              <p class="footer-label">Contact:</p>
+              <a href="tel:+442012345678" class="footer-contact-link">+44 20 1234 5678</a>
+              <a href="mailto:hello@kickslab.demo" class="footer-contact-link">hello@kickslab.demo</a>
+            </div>
+
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram">IG</a>
+              <a href="#" aria-label="X">X</a>
+              <a href="#" aria-label="LinkedIn">IN</a>
+              <a href="#" aria-label="GitHub">GH</a>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div class="footer-col">
+              <a href="#products">Women</a>
+              <a href="#products">Men</a>
+              <a href="#products">Kids</a>
+              <a href="#products">New Arrivals</a>
+              <a href="#best-selling">Best Sellers</a>
+            </div>
+
+            <div class="footer-col">
+              <a href="#">Shipping</a>
+              <a href="#">Returns</a>
+              <a href="#">Size Guide</a>
+              <a href="#">FAQ</a>
+              <a href="#">Contact Us</a>
+            </div>
+
+            <div class="footer-col">
+              <a href="#">About</a>
+              <a href="#">Careers</a>
+              <a href="#">Sustainability</a>
+              <a href="#">Privacy Policy</a>
+              <a href="#">Terms</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Abdulbosit Jalilov. All rights reserved. Designed &amp; built for portfolio.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+    <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping cart">
+      <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="cart-close" class="cart-close" aria-label="Close cart">✕</button>
+      </div>
+
+      <div id="cart-items" class="cart-items"></div>
+
+      <div class="cart-footer">
+        <div class="cart-total-row">
+          <span>Total</span>
+          <span id="cart-total">$0</span>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </aside>
+
+    <!-- Product Modal -->
+    <div id="modal-overlay" class="modal-overlay"></div>
+
+    <div id="product-modal" class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button id="modal-close" class="modal-close" aria-label="Close modal">✕</button>
+
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="" />
+      </div>
+
+      <div class="modal-info">
+        <h2 id="modal-title" class="modal-title">Product Title</h2>
+        <p id="modal-price" class="modal-price">$0</p>
+
+        <div class="size-selector">
+          <p class="size-label">Select Size:</p>
+          <div id="size-options" class="size-options">
+            <button class="size-btn" data-size="39">39</button>
+            <button class="size-btn" data-size="40">40</button>
+            <button class="size-btn active" data-size="41">41</button>
+            <button class="size-btn" data-size="42">42</button>
+            <button class="size-btn" data-size="43">43</button>
+            <button class="size-btn" data-size="44">44</button>
+          </div>
+        </div>
+
+        <button id="modal-add-btn" class="modal-add-btn">Add To Cart</button>
+      </div>
+    </div>
+  </body>
+</html>
